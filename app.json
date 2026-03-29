@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Mento",
+    "slug": "mento",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "mento",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.mento.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Mento uses your camera to capture moments throughout your day.",
+        "NSMicrophoneUsageDescription": "Mento uses your microphone for voice memos.",
+        "NSPhotoLibraryUsageDescription": "Mento accesses your photos to include them in your journal."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "app.mento.mobile",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Mento uses your camera to capture moments throughout your day."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Mento uses your microphone for voice memos."
+        }
+      ]
+    ]
+  }
+}
